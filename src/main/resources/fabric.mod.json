@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "legendaryweapons",
+  "version": "1.0.0",
+  "name": "Legendary Weapons",
+  "description": "Five legendary weapons crafted through a 10 minute ritual.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.legendary.LegendaryWeapons"],
+    "client": ["net.legendary.client.LegendaryClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

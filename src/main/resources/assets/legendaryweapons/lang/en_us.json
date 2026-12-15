@@ -1,0 +1,12 @@
+{
+  "item.legendaryweapons.frostbite": "Frostbite",
+  "item.legendaryweapons.void_walker": "Void Walker",
+  "item.legendaryweapons.lifesteal_sword": "Lifesteal Sword",
+  "item.legendaryweapons.all_enchant_trident": "Trident of All Enchants",
+  "item.legendaryweapons.spear": "Legendary Spear",
+  "block.legendaryweapons.ritual_altar": "Ritual Altar",
+  "itemGroup.legendaryweapons": "Legendary Weapons",
+  "key.legendaryweapons.ability1": "Weapon Ability 1",
+  "key.legendaryweapons.ability2": "Weapon Ability 2",
+  "key.categories.legendaryweapons": "Legendary Weapons"
+}
