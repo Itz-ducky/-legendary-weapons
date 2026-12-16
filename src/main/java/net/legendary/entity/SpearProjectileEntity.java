@@ -59,7 +59,6 @@ public class SpearProjectileEntity extends ThrownItemEntity {
             Vec3d to = owner.getEyePos().subtract(getEntityPos());
             if (to.length() < 1.5) { discard(); return; }
             setVelocity(to.normalize().multiply(1.6));
-            velocityModified = true;
         }
     }
 }

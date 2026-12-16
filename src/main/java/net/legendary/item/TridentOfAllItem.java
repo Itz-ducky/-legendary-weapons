@@ -22,7 +22,7 @@ public class TridentOfAllItem extends TridentItem implements AbilityItem {
             Enchantments.LOYALTY, Enchantments.RIPTIDE, Enchantments.CHANNELING};
     private static final int[] MODE_LEVELS = {3, 3, 1};
 
-    public TridentOfAllItem(Settings s) { super(s); }
+    public TridentOfAllItem(net.minecraft.item.Item.Settings s) { super(s); }
 
     private static RegistryEntry<Enchantment> entry(ServerWorld w, RegistryKey<Enchantment> k) {
         return w.getRegistryManager().getOrThrow(RegistryKeys.ENCHANTMENT).getOrThrow(k);

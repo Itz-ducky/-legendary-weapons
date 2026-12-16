@@ -102,9 +102,14 @@ public class LegendaryWeapons implements ModInitializer {
     public static void launch(ServerPlayerEntity p, double upwardVelocity) {
         Vec3d v = p.getVelocity();
         p.setVelocity(v.x, upwardVelocity, v.z);
-        p.velocityModified = true;
+        sendVelocity(p);
         p.fallDistance = 0;
-        NO_FALL.put(p.getUuid(), p.getEntityWorld().getServer().getTicks());
+        NO_FALL.put(p.getUuid(), (long) p.getEntityWorld().getServer().getTicks());
+    }
+
+    /** Tells the player's client about a velocity change we made on the server. */
+    public static void sendVelocity(ServerPlayerEntity p) {
+        p.networkHandler.sendPacket(new net.minecraft.network.packet.s2c.play.EntityVelocityUpdateS2CPacket(p));
     }
 
     public static void applyHearts(ServerPlayerEntity p) {
